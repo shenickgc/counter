@@ -44,7 +44,7 @@ export default function App() {
                           key={i}
                           className="heart"
                           style={{
-                            left: `${40 + (i - (NAME.length - 1) / 2) * 12}%`,
+                            left: `${45 + (i - (NAME.length - 1) / 2) * 12}%`,
                             animationDelay: `${i * 0.4}s`,
                           }}
                       >
